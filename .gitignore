@@ -1,0 +1,18 @@
+.venv/
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Raw files downloaded by the notebook
+/new_route_data.json
+/new_package_data.json
+/new_travel_times.json
+
+# Earlier local prototype and distribution archive
+/delivery.ipynb
+/figures/
+/results/
+/risk_aware_delivery_optimization.zip
